@@ -1,4 +1,5 @@
 import React from 'react'
+import Form from './form'
 
 const App = () => {
   return (
@@ -11,6 +12,7 @@ const App = () => {
         <li>Natural Language Processing</li>
         <li>RAG</li>
         <li>AI Ethics and Responsible Use</li>
+        <Form/>
       </ul>
     </div>
   )
